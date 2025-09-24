@@ -1,0 +1,10 @@
+{
+  "name": "windowtitle",
+  "url": "https://github.com/yourname/windowtitle",
+  "license": "MIT",
+  "tags": ["window", "title", "openfl"],
+  "description": "Small utility for changing the window title in OpenFL/HaxeFlixel games.",
+  "version": "1.0.0",
+  "releasenote": "Initial release.",
+  "contributors": ["yourname"]
+}
